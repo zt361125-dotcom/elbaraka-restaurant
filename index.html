@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مطعم البركة</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f3f4f6;
+}
+
+/* Navbar */
+header {
+    background: #0f172a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: #22d3ee;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to left, #1e3a8a, #0ea5e9);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.hero button {
+    background: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #e0f2fe;
+}
+
+/* Menu */
+.menu {
+    padding: 40px;
+    text-align: center;
+}
+
+.menu h2 {
+    margin-bottom: 30px;
+}
+
+.card {
+    background: white;
+    display: flex;
+    align-items: center;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 12px;
+    width: 85%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+.card img {
+    width: 150px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+
+.card span {
+    color: #0ea5e9;
+    font-weight: bold;
+}
+
+/* Contact */
+.contact {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact button {
+    background: #22d3ee;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card img {
+        margin: 0 0 15px 0;
+        width: 100%;
+    }
+
+    header {
+        flex-direction: column;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>مطعم البركة</h1>
+    <nav>
+        <a href="#">الرئيسية</a>
+        <a href="#menu">المنيو</a>
+        <a href="#contact">تواصل</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>أحلى طعم وأجمد أكل شعبي</h2>
+    <button>اطلب أونلاين</button>
+</section>
+
+<section id="menu" class="menu">
+    <h2>المنيو</h2>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?grilled-chicken" alt="">
+        <div>
+            <h3>ربع فرخة مشوية + كشري</h3>
+            <p>وجبة مميزة مع أرز وسلطة</p>
+            <span>95 جنيه</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?koshari" alt="">
+        <div>
+            <h3>كشري صغير</h3>
+            <p>طبق صغير بطعم رائع</p>
+            <span>25 جنيه</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?koshari-food" alt="">
+        <div>
+            <h3>كشري كبير</h3>
+            <p>طبق عائلي مشبع</p>
+            <span>45 جنيه</span>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://source.unsplash.com/400x300/?egyptian-food" alt="">
+        <div>
+            <h3>طواجن مشكلة</h3>
+            <p>طاجن لحمة أو فراخ بالفرن</p>
+            <span>80 جنيه</span>
+        </div>
+    </div>
+
+</section>
+
+<section id="contact" class="contact">
+    <h2>تواصل معنا</h2>
+    <p>📞 01001234567</p>
+    <button>اطلب الآن</button>
+</section>
+
+<footer>
+    © 2026 مطعم البركة - جميع الحقوق محفوظة
+</footer>
+
+</body>
+</html>
